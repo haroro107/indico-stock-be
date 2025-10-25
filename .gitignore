@@ -1,0 +1,38 @@
+# Binaries
+*.exe
+indico-be
+bin/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+/tmp/
+temp/
+
+# Settlement files
+settlements/
+*.csv
+
+# Go specific
+vendor/
+
+# Database
+*.db
+*.sqlite
+
+# Docker volumes
+postgres_data/
